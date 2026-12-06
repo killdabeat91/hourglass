@@ -2,6 +2,11 @@
 
 **Hourglass** is a trustless native `ugnot` payment streaming and programmable vesting vault built for **Gno.land (`onyx-1`)**.
 
+- **Live Web UI:** https://killdabeat91.github.io/hourglass/
+- **Live `gnoweb` Realm:** https://onyx.testnets.gno.land/r/g163vla4kt6wd2aghv0qwyazjuvtw30npuy92yk7/hourglass
+- **On-Chain SVG Gallery:** https://onyx.testnets.gno.land/r/g163vla4kt6wd2aghv0qwyazjuvtw30npuy92yk7/hourglass:curves
+- **Reusable Pure Package:** https://onyx.testnets.gno.land/p/g163vla4kt6wd2aghv0qwyazjuvtw30npuy92yk7/curves
+
 While standard vesting contracts only support straight-line linear unlocks, Hourglass separates a reusable, zero-float, overflow-safe curve math + SVG rendering library (`p/.../curves`) from a solvent streaming vault realm (`r/.../hourglass`) and pairs it with an interactive Web dApp (`web/`).
 
 ---
@@ -98,6 +103,7 @@ pnpm build
 
 ## Live `onyx-1` Deployment Links
 
+- **Companion Web UI (GitHub Pages):** https://killdabeat91.github.io/hourglass/
 - **Testnet Network:** `onyx-1` (`https://rpc.onyx.testnets.gno.land:443`)
 - **Pure Package (`curves`, deployed at block `#1668264`):** https://onyx.testnets.gno.land/p/g163vla4kt6wd2aghv0qwyazjuvtw30npuy92yk7/curves
 - **Vault Realm (`hourglass`, deployed at block `#1668268`):** https://onyx.testnets.gno.land/r/g163vla4kt6wd2aghv0qwyazjuvtw30npuy92yk7/hourglass

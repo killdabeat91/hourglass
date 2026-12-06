@@ -1,0 +1,7 @@
+.gno-deps/
+web/node_modules/
+web/dist/
+web/.env.local
+*.tsbuildinfo
+*.key
+.DS_Store

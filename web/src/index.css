@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: var(--hg-canvas);
+  --color-surface: var(--hg-surface);
+  --color-subtle: var(--hg-subtle);
+  --color-line: var(--hg-line);
+  --color-line-strong: var(--hg-line-strong);
+  --color-ink: var(--hg-ink);
+  --color-ink-muted: var(--hg-ink-muted);
+  --color-ink-faint: var(--hg-ink-faint);
+  --color-accent: var(--hg-accent);
+  --color-positive: var(--hg-positive);
+  --color-danger: var(--hg-danger);
+}
+
+:root {
+  color-scheme: light;
+  --hg-canvas: #f7f6f2;
+  --hg-surface: #ffffff;
+  --hg-subtle: #f1efe9;
+  --hg-line: #e4e1d8;
+  --hg-line-strong: #cbc6b8;
+  --hg-ink: #161614;
+  --hg-ink-muted: #5c5a52;
+  --hg-ink-faint: #8a877d;
+  --hg-accent: #b45309;
+  --hg-positive: #15803d;
+  --hg-danger: #b91c1c;
+  --hg-chart-grid: #ece9e1;
+  --hg-chart-guide: #c4bfb2;
+}
+
+.dark {
+  color-scheme: dark;
+  --hg-canvas: #10100f;
+  --hg-surface: #171715;
+  --hg-subtle: #1f1f1c;
+  --hg-line: #2a2a26;
+  --hg-line-strong: #3e3e38;
+  --hg-ink: #f4f3ee;
+  --hg-ink-muted: #a3a095;
+  --hg-ink-faint: #706e65;
+  --hg-accent: #d97706;
+  --hg-positive: #22c55e;
+  --hg-danger: #ef4444;
+  --hg-chart-grid: #252521;
+  --hg-chart-guide: #4a4942;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    background-color: var(--hg-canvas);
+    color: var(--hg-ink);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: var(--hg-line);
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--hg-ink);
+  border: 2px solid var(--hg-surface);
+  box-shadow: 0 0 0 1px var(--hg-line-strong);
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--hg-ink);
+  border: 2px solid var(--hg-surface);
+  box-shadow: 0 0 0 1px var(--hg-line-strong);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
